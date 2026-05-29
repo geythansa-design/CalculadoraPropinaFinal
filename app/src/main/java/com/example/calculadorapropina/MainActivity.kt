@@ -37,7 +37,7 @@ fun CalculadoraPropina() {
 
         Spacer(modifier = Modifier.height(20.dp))
 
-        //TextFields y botón agregado
+        //TextFields y botón agregados
         TextField(
             value = monto,
             onValueChange = { monto = it },
