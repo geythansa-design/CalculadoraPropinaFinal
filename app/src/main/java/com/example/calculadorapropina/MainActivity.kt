@@ -51,7 +51,7 @@ fun CalculadoraPropina() {
             onValueChange = { porcentaje = it },
             label = { Text("Porcentaje de propina") }
         )
-
+//Calculo de propina implementado
         Spacer(modifier = Modifier.height(20.dp))
 
         Button(onClick = {
